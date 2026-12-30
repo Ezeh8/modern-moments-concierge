@@ -30,6 +30,8 @@ It does a coordinator's pre-tour work in one guided flow:
 - Separate layouts for desktop and phone, such as a 2 x 2 partners grid on phone.
 - Consistent buttons: hollow, blue on hover, yellow when selected.
 - Keyboard focus is visible on form fields.
+- The main cards have a floral vine border, with a flower in each corner, drawn in CSS (`floral-border.css` in this repo).
+- Photos on the mood board can be enlarged, so a client can look closely before choosing.
 
 ## How it was built and checked
 Built through step-by-step Agentplace builder prompts, each with a scope line (what must not change) and a check list for desktop and phone. After each publish, the live site was re-read and checked at desktop and phone widths before the next change. The email routing was confirmed by a server audit.
